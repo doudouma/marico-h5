@@ -116,4 +116,4 @@ Map Shifting
 </table>
 
 Welcome everyone to exchange more gaming resources and experience
-<a href="https://100mini.com/">100mini</a>
+<a href="https://100mini.com/">100mini games</a>
